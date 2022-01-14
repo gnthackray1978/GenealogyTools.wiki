@@ -12,3 +12,5 @@ Haphazard collection of tools to process genealogical data.
 *Technical stuff*  
 [Logging](https://github.com/gnthackray1978/GenealogyTools/wiki/Logging-System)  
 [Online DB](https://github.com/gnthackray1978/GenealogyTools/wiki/Online-DB)  
+[Build Notes](https://github.com/gnthackray1978/GenealogyTools/wiki/Build-notes)
+[Usage Notes](https://github.com/gnthackray1978/GenealogyTools/wiki/Usage-Notes)
