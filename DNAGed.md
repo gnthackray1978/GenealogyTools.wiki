@@ -1,12 +1,10 @@
-## What is dnaged
+### Dnaged
 dnaged is a program that downloads the trees of ancestrydna matches and stores them in sqlite db.
 
-## What I am using it for
-Extracting useful information from those trees. 
+### Overview
+To extract useful information from those trees. 
 
-## How am I doing that
-
-### Part 1 - extracting subset of relavent data.
+### Parse out subset of relevant data.
 
 DNAGedImporter contains a ImportDataStore object. This has a bunch of collections related to what's in the dnaged sqlite db. It also has DNAGEDContext which a EFCore context for the genDB.db sqlite db.
 
@@ -20,5 +18,8 @@ read/write is mostly handled by SqlLiteCommands as EFCore turned out to be extre
 
 whole thing is started by calling DNAGedImporter.Import();
 
-### Part 2 - looking for dupes.
+### Part 2 find dupes.
 
+PersonDupeLib tries to find potential dupes in the genDB.db.
+Quite a lot of clean up is required on the data because birth and death locations are never entered in a uniform way.
+Following the clean up it, works by comparing birthyear christianname surname birthcounty and grouping people together if all 4 things are the same.
