@@ -18,7 +18,7 @@ read/write is mostly handled by SqlLiteCommands as EFCore turned out to be extre
 
 whole thing is started by calling DNAGedImporter.Import();
 
-### Part 2 find dupes.
+### Search for dupes and group together potentially similar people from the trees. 
 
 PersonDupeLib tries to find potential dupes in the genDB.db.
 Quite a lot of clean up is required on the data because birth and death locations are never entered in a uniform way.
